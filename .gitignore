@@ -1,0 +1,3 @@
+# Runtime backup snapshots and execution logs
+backups/
+logs/
